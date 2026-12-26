@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-solarized.svg",
+  "backgroundColor": "#00141a",
+  "foregroundColor": "#ADB8B8",
+  "strongColor": "#2aa198",
+  "weakColor": "#586e75",
+  "radarColor": "#268bd2",
+  "growingAnimation": true,
+  "contribColors": ["#073642", "#0f4c52", "#1a7a80", "#2aa198", "#fdf6e3"]
+}
