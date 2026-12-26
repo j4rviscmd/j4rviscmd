@@ -1,28 +1,23 @@
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&pause=1000&color=2AA198&random=false&width=620&lines=Hi%2C+I'm+j4rviscmd;TypeScript+%C3%97+Rust+%C3%97+Tauri;Desktop+App+%2F+Dev+Tool+Developer" alt="typing" />
-</div>
+<p align="center">
+  <img src="assets/runaway.png" alt="Terminal showing an AI coding agent saying: I accidentally committed directly to main. Pushing now.">
+</p>
 
-<div align="center">
-  <a href="https://u8views.com/github/j4rviscmd">
-    <img src="https://u8views.com/api/v1/github/profiles/127029311/views/day-week-month-total-count.svg" alt="profile views" />
-  </a>
-</div>
+Hi, I'm j4rviscmd — a developer in Tokyo who builds small tools that make daily computing less annoying
 
-<div align="center">
+<table align="center">
+  <tr>
+    <td width="406" align="center" valign="middle"><img width="380" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=j4rviscmd&utcOffset=9&theme=github_dark" alt="Commits by time of day (UTC+9)"></td>
+    <td width="406" align="center" valign="middle"><img width="380" src="stargazers.svg" alt="Stargazers over time"></td>
+  </tr>
+</table>
 
-QOL爆ｱｹﾞツールを作るのが好きです。<br>よくTauri2.0でデスクトップアプリを開発しています。
+<p align="center">
+  <img width="100%" src="profile-3d-contrib/profile-solarized.svg" alt="Contribution skyline">
+</p>
 
-e.g. [bilibili-downloader-gui](https://github.com/j4rviscmd/bilibili-downloader-gui) (Tauri製 Bilibili動画ダウンローダ)
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://github-readme-stats-alpha-umber-83.vercel.app/api?username=j4rviscmd&show_icons=true&include_all_commits=true&count_private=true&bg_color=00141a&title_color=2aa198&text_color=ADB8B8&icon_color=268bd2&border_color=073642" alt="stats" height="150" />
-  <img src="languages.svg" alt="languages" height="150" />
-</div>
-
-<div align="center">
-  <img src="github-metrics.svg" alt="metrics" width="400" />
-</div>
+<table align="center">
+  <tr>
+    <td width="406" align="center" valign="middle"><img width="380" src="https://github-readme-stats-alpha-umber-83.vercel.app/api?username=j4rviscmd&show_icons=true&include_all_commits=true&count_private=true&bg_color=00141a&title_color=2aa198&text_color=ADB8B8&icon_color=268bd2&border_color=073642&disable_animations=true" alt="GitHub stats"></td>
+    <td width="406" align="center" valign="middle"><img width="380" src="https://streak-stats.demolab.com?user=j4rviscmd&theme=solarized-dark&disable_animations=true" alt="Contribution streak"></td>
+  </tr>
+</table>
