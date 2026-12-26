@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/runaway.png" alt="Terminal showing an AI coding agent saying: I accidentally committed directly to main. Pushing now.">
+  <img src="assets/runaway.png" alt="Terminal showing an AI coding agent saying: I accidentally committed directly to main. Pushing now."><img src="https://u8views.com/api/v1/github/profiles/127029311/views/day-week-month-total-count.svg" width="0" height="0" alt="">
 </p>
 
 Hi, I'm j4rviscmd — a developer in Tokyo who builds small tools that make daily computing less annoying
