@@ -28,6 +28,8 @@ jobs:
           SETTING_JSON: .github/profile-3d-settings.json
       - name: Add legend
         run: python3 .github/scripts/inject_legend.py profile-3d-contrib/profile-solarized.svg .github/profile-3d-settings.json
+      - name: Loop chart animations
+        run: python3 .github/scripts/loop_animations.py profile-3d-contrib/profile-solarized.svg
       - name: Commit & Push
         run: |
           git config user.name github-actions
