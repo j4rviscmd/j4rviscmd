@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="100" viewBox="0 0 680 100" role="img" aria-label="Hi, I'm j4rviscmd — a developer in Tokyo who builds small tools that make daily computing less annoying">
+  <!-- Note: colors are Solarized (#93a1a1 text, #eee8d5 name) to match the profile's dark-themed stat cards; low name contrast on GitHub's light theme is a known, accepted tradeoff -->
+  <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle" fill="#93a1a1">
+    <!-- Note: the name's style is a deliberate design decision: italic, no bold, 32px (stepped down from 40px via 36px, bold explicitly removed); dx="10" intentionally tunes the gap after "I'm" -->
+    <text x="340" y="40" font-size="18">Hi, I'm&#160;<tspan dx="10" font-size="32" font-style="italic" fill="#eee8d5">j4rviscmd</tspan></text>
+    <text x="340" y="78" font-size="17">a developer in Tokyo who builds small tools that make daily computing less annoying</text>
+  </g>
+</svg>

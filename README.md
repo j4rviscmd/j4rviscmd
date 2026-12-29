@@ -5,7 +5,9 @@
 </p>
 
 <p align="center">
-  <b>Hi, I'm j4rviscmd</b> — a developer in Tokyo who builds small tools that make daily computing less annoying
+  <!-- Why: plain 16px intro text was visually buried among the stats cards, and GitHub offers no way to scale README text other than headings, so the intro is rendered as an SVG nameplate (intro.svg) instead of styled text -->
+  <!-- Note: width 680 keeps the tagline on one line when placed between the skyline and the stats-card tables (verified against a layout mockup) -->
+  <img src="intro.svg" width="680" alt="Hi, I'm j4rviscmd — a developer in Tokyo who builds small tools that make daily computing less annoying">
 </p>
 
 <table align="center">
